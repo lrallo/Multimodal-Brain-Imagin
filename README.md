@@ -32,8 +32,8 @@ This project implements a complete pipeline for the pre-processing and quantific
 - **Metabolism along Functional Gradients:** A moderate, significant negative association was found between SUVr and Gradient 1 (p<0.001). This indicates that glucose metabolism variability is related to the principal axis of cortical functional organization (the transition from unimodal sensory-motor regions to transmodal association areas) rather than strictly graph-based hubness.
 
 ## 📁 Repository Structure
-- `MAIN_FSL.sh`: Bash script containing the FSL processing commands for structural and functional images.
-- `MAIN_MATLAB.m`: MATLAB script for signal filtering, SUVr calculation, FC matrices computation, and Graph Theory analysis.
+- `code/MAIN_FSL.sh`: Bash script containing the FSL processing commands for structural and functional images.
+- `code/MAIN_MATLAB.m`: MATLAB script for signal filtering, SUVr calculation, FC matrices computation, and Graph Theory analysis.
 - `Multimodal_Brain_Imaging_Report.pdf`: Comprehensive technical report detailing the methodology, biochemical justifications, and results.
 - `Project_Presentation.pdf`: Summary presentation of the analysis.
 - `figures/`: Graphical outputs of the processing pipeline, including FC matrices, BOLD time series, and functional gradient scatterplots.
