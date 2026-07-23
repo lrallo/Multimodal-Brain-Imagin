@@ -1,0 +1,1 @@
+| **[Multimodal Brain Imaging Integration](https://github.com/lrallo/Multimodal-Brain-Imaging)** | Pipeline for preprocessing and integrating T1w, [18F]FDG-PET, and rs-fMRI data to investigate the relationship between brain functional organization and metabolic burden using FSL and Graph Theory. | MATLAB, FSL, Shell |
